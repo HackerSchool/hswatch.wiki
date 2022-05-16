@@ -16,7 +16,7 @@ There are components soldered in both sides of the PCB, the components should be
 
 |     | Front  | Back  |
 |:---:|:---:|:---:|
-| Only PCB | ![PCB front](https://github.com/HackerSchool/hswatch/blob/master/docs/img/pcb_front.png) | ![PCB back](https://github.com/HackerSchool/hswatch/blob/master/docs/img/pcb_back.png) |
+| Only PCB | <img src="https://github.com/HackerSchool/hswatch/blob/master/docs/img/pcb_front.png" alt="PCB front" width="40%"/> | ![PCB back](https://github.com/HackerSchool/hswatch/blob/master/docs/img/pcb_back.png) |
 | All components soldered | ![PCB front finished](https://github.com/HackerSchool/hswatch/blob/master/docs/img/peripheral_board_front.jpg) | ![PCB back finished](https://github.com/HackerSchool/hswatch/blob/master/docs/img/peripheral_board_back.jpg) |
 
 
