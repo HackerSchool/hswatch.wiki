@@ -19,8 +19,8 @@ There are components soldered in both sides of the PCB, the components should be
 | Only PCB | <img src="https://github.com/HackerSchool/hswatch/blob/master/docs/img/pcb_front.png" alt="PCB front" width="80%"/> | <img src="https://github.com/HackerSchool/hswatch/blob/master/docs/img/pcb_back.png" alt="PCB back" width="100%"/> |
 | All components soldered | <img src="https://github.com/HackerSchool/hswatch/blob/master/docs/img/peripheral_board_front.jpg" alt="PCB front finished" width="80%"/> | <img src="https://github.com/HackerSchool/hswatch/blob/master/docs/img/peripheral_board_back.jpg" alt="PCB back finished" width="100%"/> |
 
-
-
-
 Due to some joints becoming inaccessible when all the components are soldered, the order in which the components are soldered is important. In this way we suggest the following soldering order:
-- 
+- Solder resistors R1, R2, R3, R4, R5 in the back side of the board, being:
+	- R1 and R2 a [47k&#8486; resistor](https://github.com/HackerSchool/hswatch/blob/master/docs/img/components/47kr.png) 
+	- R3 and R4 a [100k&#8486; resistor](https://github.com/HackerSchool/hswatch/blob/master/docs/img/components/100kr.png)
+	- R5 a [100&#8486; resistor](https://github.com/HackerSchool/hswatch/blob/master/docs/img/components/100r.png)
