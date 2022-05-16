@@ -9,3 +9,17 @@ Before soldering, you should water the cleaning sponge with distilled water and 
 4. Well done, let the joint cool down;
 
 ![Soldering tips](https://github.com/HackerSchool/hswatch/blob/master/docs/img/soldering_tips.jpg)
+
+## Soldering order
+
+There are components soldered in both sides of the PCB, the components should be positioned in the side where its outline and identifier is shown. The following images show the PCBs before and after soldering in both sides.
+
+|     | Front  | Back  |
+|:---:|:---:|:---:|
+| Only PCB | ![PCB front](https://github.com/HackerSchool/hswatch/blob/master/docs/img/pcb_front.png) | ![PCB back](https://github.com/HackerSchool/hswatch/blob/master/docs/img/pcb_back.png) |
+
+
+
+
+Due to some joints becoming inaccessible when all the components are soldered, the order in which the components are soldered is important. In this way we suggest the following soldering order:
+- 
