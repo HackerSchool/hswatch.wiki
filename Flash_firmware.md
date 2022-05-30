@@ -38,3 +38,5 @@ Note: You will need to log out and log back in again (or reboot) for the user gr
 
 1. Go to *Chronograph & Timer* app on the HSWatch main menu and set the timer to count down 3 seconds and start the timer. After counting down 3 seconds you should hear the watch buzzer and fell the vibration motor working;
 2. Go to *Flashlight* app on the HSWatch main menu and turn the Led On. To test all the colors change the color of the led in the *Flashlight* app.
+
+To help navigate in the HSWatch menus to the previous tasks, follow the user manual images in the following directory: [https://github.com/HackerSchool/hswatch/tree/master/docs/img/user_manual](https://github.com/HackerSchool/hswatch/tree/master/docs/img/user_manual).
