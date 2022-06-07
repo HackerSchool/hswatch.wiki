@@ -25,6 +25,8 @@
 
 Note: You will need to log out and log back in again (or reboot) for the user group changes to take effect.
 
+Also for Arch users: the `brltty` package interferes with the USB connection, so you have to [uncomment a few lines on a udev rule](https://bbs.archlinux.org/viewtopic.php?id=270617) or uninstall the package.
+
 ## Build and Upload firmware
 
 1. Clone or Download the HSWatch repository: [https://github.com/HackerSchool/hswatch](https://github.com/HackerSchool/hswatch); 
