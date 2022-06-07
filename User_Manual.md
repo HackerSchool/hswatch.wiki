@@ -15,3 +15,17 @@
 ![Chronograph & Timer](https://github.com/HackerSchool/hswatch/blob/master/docs/img/user_manual/chronograph_timer.png)
 
 ## Alarm
+
+![Alarm](https://github.com/HackerSchool/hswatch/blob/master/docs/img/user_manual/alarm.png)
+
+## Weather
+
+![Weather](https://github.com/HackerSchool/hswatch/blob/master/docs/img/user_manual/weather.png)
+
+## Flashlight
+
+![Flashlight](https://github.com/HackerSchool/hswatch/blob/master/docs/img/user_manual/flashlight.png)
+
+## Settings
+
+![Settings](https://github.com/HackerSchool/hswatch/blob/master/docs/img/user_manual/settings.png)
