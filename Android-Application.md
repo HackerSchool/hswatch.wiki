@@ -27,5 +27,16 @@ implementation project(":hswatch_connection_module")
 After all this, we can use now the module `hswatch_connection` in the project without a problem.
 To prove it, one could install the application directly to a physical device, which will be the next topic to cover.
 
-### Setup the application
-First
+### Setup the phone to receive the application
+To check if you can add this application into the Android phone, you need to see, in the Settings app, the section *Developer Options* (Opções de programador em português).
+If yes, you're good to go.
+If not, then just go to the `About phone` or something similar at the end, normally, of the Settings app and then type 7 (Seven) times in the `Software information > Build number` (Nº de compilação em português), which is normally under the Kernel version.
+After that, just inputs any request that the phone is asking you to do and, at the end, you're good to go (hopefully) to install the application.
+
+To install it, one could just go to the Android Studio, connect the phone with a USB cable (if you got one) or with WI-FI (in case of the Android 11 users) to the program and then run it in the play button at the top right (slightly to the middle though).
+If everything goes north, congratulations! 
+You have your first application installed in your phone. 
+If anything goes south, just try to reread this page one more time (in case of the workshop, the first 15 minutes will be to handle this, so don't worry).
+
+## Programming the application
+To add a 
