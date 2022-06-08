@@ -9,3 +9,23 @@ As for specifications, it'll be only necessary an `Empty Activity`, language as 
 For the name of the project, it can be any name, but, in terms of simplicity, the project here presented is called *HSWatch Minified*. 
 The rest of the options can be the default ones.
 
+### Getting the module
+For the connection module, it will be needed to download it from this [template](template) or, if you already know from git, just add [this repository](this repository), and add to the root of the project.
+After that, open the project in the Android Studio and open, in left side bar `Project`, the `Gradle Scripts > settings.gradle (Project Settings)`.
+At the end of the file, add the next line:
+```gradle
+include ':hswatch_connection_module'
+```
+> This line just tells to include this submodule locally in the project building process
+
+
+As final step, in a way to use this module, it's needed to add the following line under dependencies in the `Gradle Scripts > build.gradle (:app)`:
+```gradle
+implementation project(":hswatch_connection_module")
+```
+
+After all this, we can use now the module `hswatch_connection` in the project without a problem.
+To prove it, one could install the application directly to a physical device, which will be the next topic to cover.
+
+### Setup the application
+First
